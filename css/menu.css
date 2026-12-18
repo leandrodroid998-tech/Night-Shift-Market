@@ -1,0 +1,38 @@
+/* ===== MENU v3 ===== */
+#menu{position:absolute;inset:0;z-index:14;display:none;background:#030303;overflow:hidden;--k:.4;font-family:"Courier New",Courier,monospace}
+#menu.show{display:block}
+#mcv{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#mlogo{position:absolute;left:50%;transform:translateX(-50%);height:auto;pointer-events:none;filter:drop-shadow(0 calc(var(--k)*10px) calc(var(--k)*18px) #000d)}
+#mlogo.gl{filter:drop-shadow(3px 0 0 #ff2a3d) drop-shadow(-3px 0 0 #2ff0ff) drop-shadow(0 6px 12px #000)}
+#mbtns{position:absolute;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;gap:calc(var(--k)*20px)}
+.mb{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:calc(var(--k)*84px);color:#b9b1a2;text-align:center;
+ background:linear-gradient(#2b2823,#15130f 70%,#100e0b);border:2px solid #3d3830;
+ clip-path:polygon(0 9%,1.5% 0,98% 5%,100% 0,99.4% 88%,100% 100%,2% 95%,0 100%);
+ box-shadow:inset 0 0 calc(var(--k)*26px) #000c;filter:drop-shadow(0 calc(var(--k)*6px) calc(var(--k)*8px) #000)}
+.mb::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;mix-blend-mode:multiply;
+ background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='90'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' seed='4'/><feColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.3 -.3'/></filter><rect width='160' height='90' filter='url(%23n)'/></svg>")}
+.mb img.pl{height:calc(var(--k)*58px);image-rendering:pixelated;position:relative;z-index:1}
+.mb.on{background:linear-gradient(#b8161f,#7a0c13 55%,#520709);border-color:#2a0407;color:#ffe9e4;box-shadow:inset 0 0 calc(var(--k)*30px) #2a0004,0 0 calc(var(--k)*28px) #ff2a3d44}
+.mb.on::before{content:"";position:absolute;left:calc(var(--k)*34px);top:50%;transform:translateY(-50%);border-left:calc(var(--k)*28px) solid #ddd5c8;border-top:calc(var(--k)*17px) solid transparent;border-bottom:calc(var(--k)*17px) solid transparent;z-index:2}
+.mb:disabled{opacity:.42}
+.mb:active{transform:translateY(2px) scale(.99)}
+#mfoot{position:absolute;left:6%;right:6%;display:flex;align-items:center;gap:calc(var(--k)*20px);justify-content:center;color:#8a8478;font-size:calc(var(--k)*27px);letter-spacing:calc(var(--k)*5px);white-space:nowrap;pointer-events:none;text-shadow:0 2px 4px #000}
+#mfoot::before,#mfoot::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,#0000,#a3141f 40%,#a3141f);min-width:6px}
+#mfoot::after{background:linear-gradient(270deg,#0000,#a3141f 40%,#a3141f)}
+#mpop{position:absolute;inset:0;z-index:3;display:none;align-items:center;justify-content:center;background:#000b;padding:18px}
+#mpop.show{display:flex}
+.mcard{width:min(360px,100%);background:linear-gradient(#1b1915,#0e0d0b);border:2px solid #4a1015;box-shadow:0 0 40px #000,0 0 22px #ff2a3d22;padding:18px 16px 16px;color:#cfc8b8;text-align:center;clip-path:polygon(0 3%,2% 0,98% 1.5%,100% 0,100% 97%,98% 100%,2% 98.5%,0 100%)}
+.mcard h3{margin:0 0 12px;font-size:15px;letter-spacing:5px;color:#ff8a8a;font-weight:800}
+.mcard p{margin:0 0 14px;font-size:13px;line-height:1.45;color:#b8b0a0;font-family:system-ui,sans-serif}
+.mrow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 4px;border-bottom:1px solid #2a2520;font-size:13px;letter-spacing:2px;text-align:left}
+.mrow small{display:block;font-size:10px;letter-spacing:1px;color:#7f786a;margin-top:2px;font-family:system-ui,sans-serif}
+.tg{flex:none;width:58px;height:28px;border-radius:3px;background:#1d1a16;border:2px solid #3d3830;position:relative}
+.tg::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;background:#6b6458;transition:all .15s}
+.tg.on{background:#5a0b11;border-color:#a3141f}
+.tg.on::after{left:33px;background:#ffd9d0;box-shadow:0 0 8px #ff2a3d}
+.mact{display:flex;gap:10px;margin-top:14px}
+.mact button{flex:1;padding:12px 6px;font:inherit;font-weight:800;letter-spacing:3px;font-size:12px;background:#1b1814;border:2px solid #3d3830;color:#cfc8b8}
+.mact button.red{background:linear-gradient(#a3141f,#5a0b11);border-color:#2a0407;color:#ffe9e4}
+#mexit{position:absolute;inset:0;z-index:4;display:none;flex-direction:column;align-items:center;justify-content:center;background:#000;color:#8a8478;letter-spacing:4px;font-size:14px;text-align:center;gap:20px}
+#mexit.show{display:flex}
+#mexit b{color:#a3141f;font-size:18px;letter-spacing:7px}
