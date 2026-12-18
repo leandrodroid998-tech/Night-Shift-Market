@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#050607">
+<title>NIGHT SHIFT MARKET</title>
+<link rel="icon" href="assets/img/items/vela.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+<div id="app">
+ <div id="scene">
+  <canvas id="cv"></canvas>
+  <div id="hud">
+   <div class="hb"><span id="hClock">22:00</span><small id="hNight">NOITE 1</small></div>
+   <div class="hb c"><small>PAVOR</small><div id="dBar"><i id="dFill"></i></div></div>
+   <div class="hb r"><span id="hMoney">R$ 0,00</span><small>CAIXA</small></div>
+  </div>
+  <div id="toast"></div>
+  <div id="hint">Arraste o dedo para iluminar. Mantenha o feixe nela.</div>
+  <button id="phone" aria-label="telefone"></button>
+  <button id="monit" aria-label="câmeras"></button>
+ </div>
+ <div id="panel">
+  <div id="dlg">
+   <div id="who">—</div>
+   <div id="say"></div>
+   <div id="tl"><button class="sm" id="bMan"><i data-ic="book"></i></button><button class="sm" id="bCam"><i data-ic="monitor"></i></button><button class="sm" id="bSnd"><i data-ic="sound"></i></button></div>
+  </div>
+  <div id="order">
+   <span class="lb ord">PEDIDO</span><span id="ordT" class="ord">—</span>
+   <span class="sp ord"></span>
+   <span class="lb ord">SACOLA</span><span id="cart" class="ord"></span><button class="sm ord" id="clr"><i data-ic="undo"></i></button>
+  </div>
+  <div id="grid"></div>
+  <div id="acts">
+   <button id="bLook" class="norm"><b><i data-ic="eye_off"></i></b><span>OLHAR<br>PRA BAIXO</span></button>
+   <button id="bRef" class="norm"><b><i data-ic="gun"></i></b><span>ATIRAR<br><em id="ammo"></em></span></button>
+   <button id="bSell" class="norm"><b><i data-ic="check"></i></b><span>VENDER</span></button>
+   <button id="bBadge" class="finb">ENTREGAR O CRACHÁ</button>
+   <button id="bStay" class="finb">RECUSAR E FICAR</button>
+  </div>
+ </div>
+<div id="menu">
+ <canvas id="mcv"></canvas>
+ <img id="mlogo" alt="Night Shift Market" src="assets/img/logo.png">
+ <div id="mbtns"></div>
+ <div id="mfoot">MERCADO 24H BOA-HORA • ABERTO ATÉ O AMANHECER</div>
+ <div id="mpop"></div>
+ <div id="mexit"><b>ATÉ A PRÓXIMA NOITE</b><span>O mercado fecha às seis. Ou não.</span><button class="mb" id="mback" style="width:200px;height:48px;--k:.45"><span style="position:relative;z-index:1;letter-spacing:4px">VOLTAR</span></button></div>
+</div>
+ <div id="ov"></div>
+ <div id="man"></div>
+ <div id="cams"><div class="cbox"><canvas id="camcv" width="520" height="400"></canvas><button class="btn" id="lockB"><i data-ic="lock"></i> TRANCAR ESTOQUE</button><button class="btn ghost" id="camX">FECHAR MONITOR</button></div></div>
+</div>
+
+<!-- ordem importa: scripts clássicos compartilham o escopo global -->
+<script src="js/core/util.js"></script>
+<script src="js/core/audio.js"></script>
+<script src="js/data/items.js"></script>
+<script src="js/core/icons.js"></script>
+<script src="js/data/rules.js"></script>
+<script src="js/data/customers.js"></script>
+<script src="js/core/options.js"></script>
+<script src="js/render/sprite.js"></script>
+<script src="js/render/face.js"></script>
+<script src="js/render/scene.js"></script>
+<script src="js/render/street.js"></script>
+<script src="js/render/customer.js"></script>
+<script src="js/render/counter.js"></script>
+<script src="js/render/monster.js"></script>
+<script src="js/render/cams.js"></script>
+<script src="js/render/shotgun.js"></script>
+<script src="js/render/fx.js"></script>
+<script src="js/menu/scene.js"></script>
+<script src="js/menu/ui.js"></script>
+<script src="js/game/state.js"></script>
+<script src="js/game/ui.js"></script>
+<script src="js/game/rules.js"></script>
+<script src="js/game/flow.js"></script>
+<script src="js/game/final.js"></script>
+<script src="js/game/update.js"></script>
+<script src="js/game/render.js"></script>
+<script src="js/game/main.js"></script>
+</body>
+</html>
